@@ -97,3 +97,4 @@ The local mock is a demonstration, not a language model; its templates are inten
 # generative-ai-content-assistant.
 # generative-ai-content-assistant
 # generative_ai
+# generative_ai
