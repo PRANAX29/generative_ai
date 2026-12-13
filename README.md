@@ -3,7 +3,7 @@
 
 A standalone prototype that turns an approved article into short social posts for LinkedIn, X, and Instagram. It uses a deterministic offline demo by default and can optionally call an OpenAI-compatible chat completions API. It does not publish content or connect to company systems.
 
-**GitHub repository:** [PRANAY33355/generative-ai-content-assistant](https://github.com/PRANAY33355/generative-ai-content-assistant)
+**GitHub repository:** (https://github.com/PRANAx29/generative_ai)
 
 ## Features
 
@@ -90,11 +90,4 @@ The UI envelope also reports `status` and `engine`. Downloaded JSON contains pos
 
 The local mock is a demonstration, not a language model; its templates are intentionally simple. API mode depends on the selected provider, model availability, network access, and credentials. Character-count validation is exact, while semantic claim checks are heuristic. This prototype is not connected to publishing tools and should not be used for regulated or high-stakes copy without human review.
 # generative-ai-content-assistant.
-# generative-ai-content-assistant.
-# generative-ai-content-assistant.
-=======
->>>>>>> 8e395338eccea23e52a8b39d7267077a93111558
-# generative-ai-content-assistant.
-# generative-ai-content-assistant
-# generative_ai
-# generative_ai
+
